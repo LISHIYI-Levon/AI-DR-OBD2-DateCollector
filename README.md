@@ -5,6 +5,7 @@ An Android-based data acquisition application designed for synchronized collecti
 ## App Screenshot
 <img width="359" height="801" alt="OBD2" src="https://github.com/user-attachments/assets/0739c83e-0881-4735-8520-0c248a2f5675" />
 
+
 ## Data Collection Hardware and Vehicle Speed
 <img width="1024" height="708" alt="Freematics ONE" src="https://github.com/user-attachments/assets/6ce70bcb-a456-4560-8649-8f99693076dd" />
 
