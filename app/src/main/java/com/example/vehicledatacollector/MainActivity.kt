@@ -2208,7 +2208,7 @@ class MainActivity : ComponentActivity(), SensorEventListener {
 
 
         val fileName =
-            "AI_DR_$fileNameTime.csv"
+            "AI_DR_OBD2_$fileNameTime.csv"
 
 
         val dir =
@@ -2721,7 +2721,7 @@ class MainActivity : ComponentActivity(), SensorEventListener {
                 Spacer(
                     modifier =
                         Modifier.height(
-                            8.dp
+                            20.dp
                         )
                 )
 

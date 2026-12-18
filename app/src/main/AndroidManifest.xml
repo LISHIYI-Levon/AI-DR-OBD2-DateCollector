@@ -23,7 +23,7 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:label="AI DR"
+            android:label="AI-DR (OBD2)"
             android:screenOrientation="portrait"
             android:theme="@style/Theme.VehicleDataCollector">
 

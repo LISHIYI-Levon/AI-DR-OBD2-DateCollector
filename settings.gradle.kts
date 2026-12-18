@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "VehicleDataCollector"
+rootProject.name = "AI-DR-OBD2-DataCollector"
 include(":app")
