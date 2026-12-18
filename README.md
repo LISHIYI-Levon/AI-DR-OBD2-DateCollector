@@ -2,8 +2,6 @@
 
 An Android-based data acquisition application designed for synchronized collection of smartphone IMU measurements and vehicle OBD data.
 
-## App Screenshot
-
 ## Data Collection Hardware and Vehicle Speed
 <img width="1024" height="708" alt="Freematics ONE" src="https://github.com/user-attachments/assets/6ce70bcb-a456-4560-8649-8f99693076dd" />
 *Freematics ONE OBD-II adapter.*
@@ -76,5 +74,7 @@ This application was developed for research on vehicle dead reckoning in GNSS-de
 - OBD compatibility may vary depending on the vehicle and adapter.
 - Verify USB permissions and OBD communication before formal data collection.
 - Confirm time synchronization on every smartphone before starting a multi-device experiment.
+
+## App Screenshot
 
 <img width="359" height="801" alt="OBD2" src="https://github.com/user-attachments/assets/0739c83e-0881-4735-8520-0c248a2f5675" />
