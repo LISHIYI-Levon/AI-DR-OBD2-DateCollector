@@ -2,34 +2,38 @@
 
 An Android-based data acquisition application designed for synchronized collection of smartphone IMU measurements and vehicle OBD data.
 
+## App Screenshot
+
+<img src="./obd2-screenshot.webp" alt="AI-DR OBD2 Data Collector screen" width="320" />
+
+*Data collector screen while waiting for a USB OBD adapter.*
+
 ## Features
 
-* Collects accelerometer, gyroscope, magnetometer, and barometer data
-* Reads vehicle speed through a USB-connected OBD device
-* Records forward and reverse driving direction
-* Uses NTP-based time synchronization across multiple smartphones
-* Supports scheduled data collection
-* Writes sensor data at approximately 50 Hz (20 ms intervals)
-* Records GPS data at approximately 1 Hz
-* Exports collected data as CSV files
+- Collects accelerometer, gyroscope, magnetometer, and barometer data
+- Reads vehicle speed through a USB-connected OBD device
+- Records forward and reverse driving direction
+- Uses NTP-based time synchronization across multiple smartphones
+- Supports scheduled data collection
+- Writes sensor data at approximately 50 Hz (20 ms intervals)
+- Records GPS data at approximately 1 Hz
+- Exports collected data as CSV files
 
 ## Collected Data
 
-The generated CSV file contains the following fields:
-
-| Field                        | Description                                     |
-| ---------------------------- | ----------------------------------------------- |
-| `timestamp`                  | Synchronized measurement timestamp              |
-| `obd_speed`                  | Vehicle speed obtained from OBD                 |
-| `direction`                  | Driving direction (`1`: forward, `-1`: reverse) |
-| `obd_raw`                    | Raw OBD response                                |
-| `acc_x`, `acc_y`, `acc_z`    | Accelerometer measurements                      |
-| `gyro_x`, `gyro_y`, `gyro_z` | Gyroscope measurements                          |
-| `mag_x`, `mag_y`, `mag_z`    | Magnetometer measurements                       |
-| `pressure`                   | Atmospheric pressure                            |
-| `latitude`                   | GPS latitude                                    |
-| `longitude`                  | GPS longitude                                   |
-| `altitude`                   | GPS altitude                                    |
+| Field | Description |
+| --- | --- |
+| `timestamp` | Synchronized measurement timestamp |
+| `obd_speed` | Vehicle speed obtained from OBD |
+| `direction` | Driving direction (`1` for forward, `-1` for reverse) |
+| `obd_raw` | Raw OBD response |
+| `acc_x`, `acc_y`, `acc_z` | Accelerometer measurements |
+| `gyro_x`, `gyro_y`, `gyro_z` | Gyroscope measurements |
+| `mag_x`, `mag_y`, `mag_z` | Magnetometer measurements |
+| `pressure` | Atmospheric pressure |
+| `latitude` | GPS latitude |
+| `longitude` | GPS longitude |
+| `altitude` | GPS altitude |
 
 ## Data Collection Procedure
 
@@ -44,21 +48,18 @@ The generated CSV file contains the following fields:
 
 ## Requirements
 
-* Android smartphone
-* Android Studio
-* Smartphone with USB Host/OTG support
-* Compatible USB OBD device
-* Vehicle supporting the required OBD commands
-* Internet connection for NTP synchronization
+- Android smartphone with USB Host/OTG support
+- Android Studio
+- Compatible USB OBD device
+- Vehicle supporting the required OBD commands
+- Internet connection for NTP synchronization
 
 ## Output
 
-Collected data are saved as CSV files in the Android device's download directory.
-
-Example filename:
+The app saves CSV files in the Android device's Downloads folder. Example filename
 
 ```text
-AI_DR_yyyyMMdd_HHmmss.csv
+AI_DR_OBD2_yyyyMMdd_HHmmss.csv
 ```
 
 ## Research Purpose
@@ -67,6 +68,6 @@ This application was developed for research on vehicle dead reckoning in GNSS-de
 
 ## Notes
 
-* OBD compatibility may vary depending on the vehicle and adapter.
-* Verify USB permissions and OBD communication before formal data collection.
-* Confirm time synchronization on every smartphone before starting a multi-device experiment.
+- OBD compatibility may vary depending on the vehicle and adapter.
+- Verify USB permissions and OBD communication before formal data collection.
+- Confirm time synchronization on every smartphone before starting a multi-device experiment.
