@@ -8,12 +8,12 @@ An Android-based data acquisition application designed for synchronized collecti
 
 ## Data Collection Hardware and Vehicle Speed
 <img width="1024" height="708" alt="Freematics ONE" src="https://github.com/user-attachments/assets/6ce70bcb-a456-4560-8649-8f99693076dd" />
+*Freematics ONE OBD-II adapter.*
 
 - **Recording device** — Android smartphone with USB Host/OTG support.
 - **Vehicle adapter** — ELM327-compatible USB OBD-II adapter connected to the vehicle's OBD-II port.
 - **Vehicle speed request** — OBD-II Mode `01`, PID `0x0D` (command `010D`).
 - **Vehicle speed response** — `41 0D XX`, where `XX` is a hexadecimal byte representing vehicle speed in km/h.
-*Data collector screen while waiting for a USB OBD adapter.*
 
 ## Features
 
