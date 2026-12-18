@@ -76,5 +76,5 @@ This application was developed for research on vehicle dead reckoning in GNSS-de
 - OBD compatibility may vary depending on the vehicle and adapter.
 - Verify USB permissions and OBD communication before formal data collection.
 - Confirm time synchronization on every smartphone before starting a multi-device experiment.
-- 
+
 <img width="359" height="801" alt="OBD2" src="https://github.com/user-attachments/assets/0739c83e-0881-4735-8520-0c248a2f5675" />
