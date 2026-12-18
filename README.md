@@ -3,8 +3,8 @@
 An Android-based data acquisition application designed for synchronized collection of smartphone IMU measurements and vehicle OBD data.
 
 ## App Screenshot
+<img width="359" height="801" alt="OBD2" src="https://github.com/user-attachments/assets/0739c83e-0881-4735-8520-0c248a2f5675" />
 
-<img src="./obd2-screenshot.webp" alt="AI-DR OBD2 Data Collector screen" width="320" />
 
 *Data collector screen while waiting for a USB OBD adapter.*
 
